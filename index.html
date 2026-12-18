@@ -1,80 +1,163 @@
-.contact-card {
-    background: #13283b;
-    border: 1px solid #ffffff15;
-    padding: 28px;
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>عینک کارل زایس | اهواز</title>
+<meta name="description" content="فروشگاه عینک کارل زایس در کیانپارس اهواز.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: #101b2c;
+    color: #f1f3f6;
+    line-height: 1.9;
+}
+
+header {
+    background: #0a1424;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #718096;
+}
+
+.logo {
+    font-size: 24px;
+    color: #d6dce5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #d6dce5;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #172b45, #080f1c);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #e0e5ec;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #b7c1ce;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #c0c8d3;
+    color: #101b2c;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 9%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 27px;
+    color: #d6dce5;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #bdc7d4;
+}
+
+.products {
+    background: #142238;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: #1d3049;
+    border: 1px solid #53657c;
+    padding: 35px 20px;
     border-radius: 10px;
 }
 
-.contact-card h3 {
-    color: #c5d0dc;
-    margin-bottom: 12px;
+.product-card h3 {
+    color: #e0e5ec;
+    margin-bottom: 10px;
 }
 
-.contact-card p {
-    color: #b7c3ce;
-    font-size: 14px;
+.product-card p {
+    color: #b7c1ce;
 }
 
-.contact-card .btn {
-    margin-top: 15px;
+.contact {
+    background: #0d192a;
 }
 
-/* Footer */
+.contact p {
+    margin: 12px 0;
+    color: #c5ced9;
+}
+
+.contact a {
+    color: #e0e5ec;
+}
 
 footer {
-    background: #050e17;
-    border-top: 1px solid #ffffff15;
-    padding: 35px 20px;
+    background: #080f1c;
+    color: #9daaba;
     text-align: center;
-    color: #91a1b0;
-    font-size: 13px;
+    padding: 22px;
+    border-top: 1px solid #34445a;
 }
 
-footer strong {
-    color: #d0dae3;
-}
-
-/* Mobile */
-
-@media(max-width: 700px) {
-    nav {
-        padding: 0 5%;
-        height: 70px;
-    }
-
-    .nav-links {
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
         gap: 12px;
-        font-size: 11px;
     }
 
-    .logo {
-        font-size: 16px;
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
     }
 
-    .hero {
-        min-height: 500px;
-        background-position: 65% center;
-    }
-
-    .hero-content {
-        padding: 60px 0;
-    }
-
-    .products-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        padding: 60px 0;
-    }
-
-    .about-box {
-        padding: 25px;
-    }
-
-    .section-title h2 {
-        font-size: 25px;
+    .hero h1 {
+        font-size: 28px;
     }
 }
 </style>
@@ -82,103 +165,72 @@ footer strong {
 
 <body>
 
-<nav>
+<header>
     <div class="logo">CARL ZEISS</div>
-
-    <div class="nav-links">
+    <nav>
         <a href="#about">درباره ما</a>
         <a href="#products">محصولات</a>
         <a href="#contact">تماس</a>
-    </div>
-</nav>
-
-<header class="hero">
-    <div class="container">
-        <div class="hero-content">
-
-            <div class="tag">ELEGANCE • QUALITY • VISION</div>
-
-            <h1>
-                دنیای دید بهتر،
-                <span>انتخابی متفاوت</span>
-            </h1>
-
-            <p>
-                به فروشگاه عینک کارل زایس خوش آمدید.
-                همراه شما برای انتخاب عینکی مناسب و تجربه‌ای متفاوت.
-            </p>
-
-            <a href="#contact" class="btn btn-primary">
-                ارتباط با فروشگاه
-            </a>
-
-            <a href="#products" class="btn btn-outline">
-                مشاهده محصولات
-            </a>
-
-        </div>
-    </div>
+    </nav>
 </header>
 
+<div class="hero">
+    <h1>دنیای دید بهتر، انتخابی متفاوت</h1>
+    <p>به فروشگاه عینک کارل زایس خوش آمدید</p>
+    <a class="button" href="#contact">ارتباط با فروشگاه</a>
+</div>
+
 <section class="about" id="about">
-    <div class="container">
-
-        <div class="section-title">
-            <span>ABOUT US</span>
-            <h2>درباره فروشگاه</h2>
-        </div>
-
-        <div class="about-box">
-            <h3>نگاهی متفاوت به دنیای عینک</h3>
-
-            <p>
-                در فروشگاه عینک کارل زایس، تلاش می‌کنیم
-                تجربه‌ای مناسب از انتخاب عینک را برای شما فراهم کنیم.
-                کیفیت، زیبایی و رضایت مشتری از اولویت‌های ماست.
-            </p>
-        </div>
-
-    </div>
+    <h2 class="section-title">درباره فروشگاه</h2>
+    <p>
+        فروشگاه عینک کارل زایس، همراه شما برای انتخاب عینک مناسب.
+        با ما تجربه‌ای متفاوت از انتخاب عینک داشته باشید.
+    </p>
 </section>
 
-<section id="products">
-    <div class="container">
+<section class="products" id="products">
+    <h2 class="section-title">محصولات ما</h2>
 
-        <div class="section-title">
-            <span>OUR COLLECTION</span>
-            <h2>دنیای عینک‌ها</h2>
-            <p>انتخابی متناسب با سبک و سلیقه شما</p>
+    <div class="product-grid">
+        <div class="product-card">
+            <h3>عینک آفتابی</h3>
+            <p>انتخابی شیک برای روزهای آفتابی</p>
         </div>
 
-        <div class="products-grid">
+        <div class="product-card">
+            <h3>عینک طبی</h3>
+            <p>برای تجربه دیدی راحت و واضح</p>
+        </div>
 
-            <div class="product">
-                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80" alt="عینک آفتابی">
-                <div class="product-info">
-                    <h3>عینک آفتابی</h3>
-                    <p>زیبایی و استایل در کنار محافظت از چشم</p>
-                </div>
-            </div>
-
-            <div class="product">
-                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=700&q=80" alt="عینک طبی">
-                <div class="product-info">
-                    <h3>عینک طبی</h3>
-                    <p>انتخابی مناسب برای استفاده روزمره</p>
-                </div>
-            </div>
-
-            <div class="product">
-                <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=700&q=80" alt="فریم عینک">
-                <div class="product-info">
-                    <h3>فریم عینک</h3>
-                    <p>ترکیبی از سادگی و ظرافت</p>
-                </div>
-            </div>
-
+        <div class="product-card">
+            <h3>فریم عینک</h3>
+            <p>تنوعی از سبک‌های مختلف</p>
         </div>
     </div>
 </section>
 
 <section class="contact" id="contact">
-    <div class="container">
+    <h2 class="section-title">تماس با ما</h2>
+
+    <p>آدرس: اهواز، کیانپارس، بین خیابان سروش و اسفند شرقی</p>
+
+    <p>
+        تلفن:
+        <a href="tel:09354303993">۰۹۳۵۴۳۰۳۹۹۳</a>
+    </p>
+
+    <p>ساعت کاری: شنبه تا پنجشنبه</p>
+    <p>صبح: ۹ تا ۱۳ | عصر: ۱۶:۳۰ تا ۲۲</p>
+    <p>جمعه: تعطیل</p>
+    <a class="button"
+       href="https://www.google.com/maps/search/?api=1&query=Ahvaz+Kianpars+Soroush+Esfand+Sharghi">
+       مشاهده روی نقشه
+    </a>
+</section>
+
+<footer>
+    © فروشگاه عینک کارل زایس
+</footer>
+
+</body>
+</html>
