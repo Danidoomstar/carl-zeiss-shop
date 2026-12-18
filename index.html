@@ -1,151 +1,184 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+.contact-card {
+    background: #13283b;
+    border: 1px solid #ffffff15;
+    padding: 28px;
+    border-radius: 10px;
+}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+.contact-card h3 {
+    color: #c5d0dc;
+    margin-bottom: 12px;
+}
 
-    <title>عینک کارل زایس</title>
+.contact-card p {
+    color: #b7c3ce;
+    font-size: 14px;
+}
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+.contact-card .btn {
+    margin-top: 15px;
+}
 
-        body {
-            margin: 0;
-            font-family: Tahoma, sans-serif;
-            direction: rtl;
-            background: linear-gradient(
-                135deg,
-                #eaf6ff,
-                #ffffff,
-                #c5e5ff
-            );
-            color: #172b3a;
-        }
+/* Footer */
 
-        header {
-            background: linear-gradient(
-                120deg,
-                #075985,
-                #38a8e8
-            );
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-            border-bottom: 5px solid #111827;
-        }
+footer {
+    background: #050e17;
+    border-top: 1px solid #ffffff15;
+    padding: 35px 20px;
+    text-align: center;
+    color: #91a1b0;
+    font-size: 13px;
+}
 
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 12px;
-        }
+footer strong {
+    color: #d0dae3;
+}
 
-        header p {
-            font-size: 18px;
-        }
+/* Mobile */
 
-        main {
-            max-width: 850px;
-            margin: 40px auto;
-            padding: 20px;
-        }
+@media(max-width: 700px) {
+    nav {
+        padding: 0 5%;
+        height: 70px;
+    }
 
-        section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 16px;
-            border-right: 5px solid #168bd0;
-            box-shadow: 0 5px 18px #00000012;
-        }
+    .nav-links {
+        gap: 12px;
+        font-size: 11px;
+    }
 
-        h2 {
-            color: #0876b5;
-        }
+    .logo {
+        font-size: 16px;
+    }
 
-        p {
-            line-height: 2;
-        }
+    .hero {
+        min-height: 500px;
+        background-position: 65% center;
+    }
 
-        a {
-            display: inline-block;
-            background: #0876b5;
-            color: white;
-            padding: 12px 22px;
-            border-radius: 9px;
-            text-decoration: none;
-            margin-top: 10px;
-            transition: 0.3s;
-        }
+    .hero-content {
+        padding: 60px 0;
+    }
 
-        a:hover {
-            background: #111827;
-        }
+    .products-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
 
-        footer {
-            background: #111827;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    section {
+        padding: 60px 0;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>عینک کارل زایس</h1>
-        <p>به فروشگاه عینک کارل زایس خوش آمدید</p>
-    </header>
+<nav>
+    <div class="logo">CARL ZEISS</div>
 
-    <main>
+    <div class="nav-links">
+        <a href="#about">درباره ما</a>
+        <a href="#products">محصولات</a>
+        <a href="#contact">تماس</a>
+    </div>
+</nav>
 
-        <section>
-            <h2>درباره ما</h2>
+<header class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="tag">ELEGANCE • QUALITY • VISION</div>
+
+            <h1>
+                دنیای دید بهتر،
+                <span>انتخابی متفاوت</span>
+            </h1>
+
             <p>
                 به فروشگاه عینک کارل زایس خوش آمدید.
-                همراه شما برای انتخاب عینک مناسب.
+                همراه شما برای انتخاب عینکی مناسب و تجربه‌ای متفاوت.
             </p>
-        </section>
 
-        <section>
-            <h2>آدرس فروشگاه</h2>
+            <a href="#contact" class="btn btn-primary">
+                ارتباط با فروشگاه
+            </a>
+
+            <a href="#products" class="btn btn-outline">
+                مشاهده محصولات
+            </a>
+
+        </div>
+    </div>
+</header>
+
+<section class="about" id="about">
+    <div class="container">
+
+        <div class="section-title">
+            <span>ABOUT US</span>
+            <h2>درباره فروشگاه</h2>
+        </div>
+
+        <div class="about-box">
+            <h3>نگاهی متفاوت به دنیای عینک</h3>
+
             <p>
-                اهواز، کیانپارس،
-                بین خیابان سروش و اسفند شرقی
+                در فروشگاه عینک کارل زایس، تلاش می‌کنیم
+                تجربه‌ای مناسب از انتخاب عینک را برای شما فراهم کنیم.
+                کیفیت، زیبایی و رضایت مشتری از اولویت‌های ماست.
             </p>
+        </div>
 
-            <a href="https://www.google.com/maps/search/?api=1&query=Ahvaz+Kianpars+Soroush+Esfand+Sharghi"
-               target="_blank">
-                مشاهده روی نقشه
-            </a>
-        </section>
+    </div>
+</section>
 
-        <section>
-            <h2>تماس با ما</h2>
-            <p>شماره تماس: ۰۹۳۵۴۳۰۳۹۹۳</p>
+<section id="products">
+    <div class="container">
 
-            <a href="tel:09354303993">
-                تماس با فروشگاه
-            </a>
-        </section>
+        <div class="section-title">
+            <span>OUR COLLECTION</span>
+            <h2>دنیای عینک‌ها</h2>
+            <p>انتخابی متناسب با سبک و سلیقه شما</p>
+        </div>
 
-        <section>
-            <h2>ساعت کاری</h2>
-            <p>شنبه تا پنجشنبه</p>
-            <p>صبح: ۹:۰۰ تا ۱۳:۰۰</p>
-            <p>عصر: ۱۶:۳۰ تا ۲۲:۰۰</p>
-            <p>جمعه: تعطیل</p>
-        </section>
+        <div class="products-grid">
 
-    </main>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80" alt="عینک آفتابی">
+                <div class="product-info">
+                    <h3>عینک آفتابی</h3>
+                    <p>زیبایی و استایل در کنار محافظت از چشم</p>
+                </div>
+            </div>
 
-    <footer>
-        <p>عینک کارل زایس | اهواز</p>
-        <p>تمامی حقوق محفوظ است.</p>
-    </footer>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=700&q=80" alt="عینک طبی">
+                <div class="product-info">
+                    <h3>عینک طبی</h3>
+                    <p>انتخابی مناسب برای استفاده روزمره</p>
+                </div>
+            </div>
 
-</body>
-</html>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=700&q=80" alt="فریم عینک">
+                <div class="product-info">
+                    <h3>فریم عینک</h3>
+                    <p>ترکیبی از سادگی و ظرافت</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
